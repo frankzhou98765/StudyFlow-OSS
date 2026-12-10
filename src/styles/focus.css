@@ -1,0 +1,24 @@
+.focus-trigger {display:inline-flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:7px 10px;min-height:34px;color:var(--text);font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.focus-trigger.needs-review {background:var(--warning-soft);border-color:var(--warning);color:var(--warning)}
+.focus-trigger small {font-size:10px;color:var(--muted)}
+.focus-launch {display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:7px 10px;min-height:34px;border:1px solid var(--border);border-radius:20px;color:var(--text);white-space:nowrap;background:var(--surface)}
+.focus-launch:hover {background:var(--surface-raised)}
+.focus-statistics {grid-column:1/-1;padding:24px;min-width:0}
+.focus-statistics h2 {display:flex;align-items:center;gap:8px}
+.focus-stat-totals {display:flex;gap:40px;margin:20px 0;color:var(--muted);font-size:12px}
+.focus-stat-totals strong {display:block;color:var(--text);font-size:23px;font-weight:500;margin-top:7px}
+.focus-week-bars {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;max-width:620px;margin-top:28px}
+.focus-week-bars>div {display:flex;align-items:center;flex-direction:column;gap:8px;color:var(--muted);font-size:11px}
+.focus-week-bars small {font-size:11px}
+.focus-bar-track {height:94px;width:min(100%,28px);display:flex;align-items:flex-end}
+.focus-bar-track i {display:block;background:var(--accent-mint);border-radius:5px 5px 2px 2px;min-height:2px;width:100%}
+:root[data-theme=dark] .focus-bar-track i {background:#589095}
+.focus-recent {margin-top:18px;border-top:1px solid var(--border)}
+.focus-recent article {display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--border);padding:12px 0;font-size:12px}
+.focus-recent strong {font-weight:500;overflow-wrap:anywhere}.focus-recent small {display:block;color:var(--muted);font-size:11px;margin-top:4px}.focus-recent article>span {white-space:nowrap;color:var(--text-secondary)}
+@media(max-width:767px){
+ .focus-launch {width:34px;height:34px;justify-content:center;padding:0}.focus-launch span {display:none}
+ .v2-topbar-actions {gap:6px}.focus-trigger {gap:4px;padding:7px 8px}.focus-trigger small {display:none}
+.v2-topbar:has(.focus-trigger) .breadcrumb-set {max-width:50px}
+ .focus-statistics {padding:18px}.focus-stat-totals {gap:28px}.focus-stat-totals strong {font-size:20px}
+}

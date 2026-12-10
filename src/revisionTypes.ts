@@ -1,0 +1,4 @@
+import type {ScopePreview} from './planningTypes';
+export interface RevisionBasis {id:string;title:string;detail:string;origin?:'simulation'}
+export interface RevisionDifference {entity:string;entity_label:string;id:string;label:string;op:'add'|'update'|'remove';reason:string;derived:boolean;basis:RevisionBasis[];fields:{field:string;before:unknown;after:unknown;display_before?:unknown;display_after?:unknown}[]}
+export interface LocalRevision {id:string;origin:'simulation'|'manual';status:'pending'|'stale'|'applied'|'rejected';can_apply:boolean;created_at:string;snapshot_id:string;preview_hash:string;patch:{title:string;explanation:string};changes:RevisionDifference[];date_changes:{task_id:string;name:string;direct:boolean;before:{date:string;minutes:number}[];after:{date:string;minutes:number}[]}[];before:Pick<ScopePreview,'period'|'workload_review'|'content_quality'>;after:Pick<ScopePreview,'period'|'workload_review'|'content_quality'>}

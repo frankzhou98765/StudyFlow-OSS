@@ -1,0 +1,3 @@
+storeDir: .runtime/pnpm-store
+allowBuilds:
+  esbuild: true

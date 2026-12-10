@@ -1,0 +1,11 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+websockets>=16,<18
+httpx>=0.28,<1
+python-dotenv>=1.2.4,<2
+pytest>=8,<10
+pypdf>=6.21,<7
+Pillow>=12.3,<13
+pyotp>=2.9,<3
+cryptography>=46,<52
+qrcode>=8,<9

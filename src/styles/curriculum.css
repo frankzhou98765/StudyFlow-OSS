@@ -1,0 +1,32 @@
+.curriculum-planner{max-width:1120px;margin:0 auto;min-width:0}
+.curriculum-planner fieldset{border:0;padding:0;margin:0;min-width:0}
+.curriculum-planner h2{font-size:17px;display:flex;align-items:center;gap:8px}
+.curriculum-planner h3{font-size:14px}
+.curriculum-goal{padding:24px;margin-bottom:20px}
+.curriculum-goal>h2{margin-bottom:18px}
+.curriculum-planner label{display:flex;flex-direction:column;gap:6px;font-size:12px;color:var(--text-secondary);min-width:0;margin-bottom:14px}
+.curriculum-planner input,.curriculum-planner textarea,.curriculum-planner select{width:100%;min-width:0;box-sizing:border-box;border:1px solid var(--border);background:var(--surface);color:var(--text);padding:10px 12px;border-radius:9px;font:inherit;font-size:14px}
+.curriculum-planner textarea{resize:vertical;line-height:1.8}
+.curriculum-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.curriculum-weekdays{display:flex;gap:12px;flex-wrap:wrap}
+.curriculum-weekdays label{flex-direction:row;align-items:center}
+.curriculum-planner input[type=checkbox]{width:16px;height:16px;flex-shrink:0;accent-color:var(--accent-action)}
+.curriculum-source-editor{padding:16px;border:1px solid var(--border);border-radius:10px;margin:12px 0}
+.curriculum-planner summary{cursor:pointer;padding:7px 0}
+.curriculum-module-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-bottom:22px}
+.curriculum-module-card{padding:16px;text-align:left;min-width:0;border:1px solid var(--border);border-radius:14px;background:var(--surface);color:var(--text)}
+.curriculum-module-card[aria-pressed=true]{border-color:var(--accent-action);box-shadow:inset 0 0 0 1px var(--accent-action)}
+.curriculum-module-card strong{display:block;font-size:14px;overflow-wrap:anywhere}
+.curriculum-module-card small{display:block;font-size:11px;color:var(--muted);line-height:1.8;margin-top:6px}
+.curriculum-module-card .plan-progress-track{height:4px}
+.curriculum-module-detail{padding:18px;margin-bottom:18px}
+.curriculum-module-detail p{font-size:12px;color:var(--text-secondary);line-height:1.9;white-space:pre-line;overflow-wrap:anywhere}
+.curriculum-module-detail h3{font-size:14px}
+.curriculum-module-detail a{color:var(--accent-ink);overflow-wrap:anywhere}
+.curriculum-module-label{font-size:10px;color:var(--plan-mint-ink);margin-bottom:5px}
+@media(max-width:767px){
+.curriculum-grid{grid-template-columns:1fr;gap:0}
+.curriculum-goal{padding:16px}
+.curriculum-planner input,.curriculum-planner select,.curriculum-planner textarea{font-size:16px}
+.curriculum-planner .page-heading{flex-wrap:wrap}
+}

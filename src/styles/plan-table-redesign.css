@@ -1,0 +1,121 @@
+/* Approved v3: use the existing shell and summary rails; only the two task pages change. */
+.plan-redesign {--task-columns:20px 48px minmax(0,1.4fr) minmax(110px,1fr) 64px 74px;--task-gap:10px;--task-tint:var(--success-soft)}
+.plan-redesign .plan-content,.plan-redesign .daily-main {container-type:inline-size;min-width:0}
+.plan-redesign .compact-plan-heading {margin-bottom:18px;gap:16px}
+.plan-redesign .compact-plan-heading h1 {font-size:24px;line-height:1.4}
+.plan-redesign .compact-plan-heading p {font-size:13px;margin-top:5px}
+.plan-redesign .heading-actions {gap:8px;flex-shrink:0}
+.plan-redesign .button {border-radius:7px;font-size:13px;min-height:34px}
+.plan-redesign .plan-summary-rail {top:0}
+.plan-redesign .plan-facts {font-size:12px}
+.plan-redesign .plan-facts dt {font-size:11px}
+.plan-redesign .plan-facts dd {font-size:12px}
+.plan-redesign .plan-summary-links>a {font-size:12px}
+.plan-redesign .plan-secondary {margin-bottom:14px;gap:8px}
+.plan-redesign .plan-fold-heading {padding:9px 12px;min-height:40px}
+.plan-redesign .plan-fold-icon {width:28px;height:28px}
+.plan-redesign .plan-view-toolbar {gap:8px;padding-bottom:12px;margin-bottom:12px}
+.plan-redesign .plan-view-toolbar :is(.plan-view-switch button,.plan-task-search input,.plan-status-label select) {min-height:34px;font-size:12px}
+.plan-redesign .plan-view-switch button {padding:6px 10px}
+.plan-redesign .plan-task-search {min-width:120px}
+.plan-redesign .plan-query-secondary {gap:8px;margin-bottom:16px}
+.plan-redesign .plan-query-secondary label {font-size:11px;gap:5px}
+.plan-redesign .plan-query-secondary :is(input,select) {min-height:32px;font-size:12px;max-width:140px}
+.plan-redesign .plan-view-hint {font-size:12px;line-height:1.7;margin:10px 0}
+.plan-redesign .plan-date-navigator {margin:16px 0}
+.plan-week-toolbar,.plan-week-title,.plan-week-controls,.plan-week-caption,.plan-date-scope,.plan-week-count {display:flex;align-items:center}
+.plan-week-toolbar {justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.plan-week-title {gap:10px;flex-wrap:wrap}
+.plan-redesign .plan-week-title h2 {font-size:18px;line-height:1.4;margin:0;font-weight:650}
+.plan-week-title select {min-height:32px;max-width:170px;padding:5px 24px 5px 9px;border:1px solid var(--border);border-radius:7px;background:var(--surface-muted);color:var(--text);font-size:12px}
+.plan-week-controls {border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.plan-week-controls button {display:flex;align-items:center;justify-content:center;gap:3px;min-height:32px;padding:6px 8px;background:var(--surface);color:var(--muted);font-size:12px;border-right:1px solid var(--border);white-space:nowrap}
+.plan-week-controls button:last-child {border-right:0}
+.plan-week-controls button:hover:not(:disabled) {background:var(--surface-raised)}
+.plan-week-days {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--surface-muted)}
+.plan-week-days>button {position:relative;min-width:0;min-height:70px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-right:1px solid var(--border);color:var(--text-secondary)}
+.plan-week-days>button:last-child {border-right:0}
+.plan-week-days>button.is-empty {background:var(--surface-raised)}
+.plan-week-days>button:hover {background:var(--surface-raised)}
+.plan-week-days>button[aria-pressed=true] {background:var(--accent-action);color:var(--action-text)}
+.plan-day-number {font-size:22px;font-weight:650;line-height:1.2;white-space:nowrap}
+.plan-day-number small {font-size:11px;font-weight:400;margin-left:5px}
+.plan-day-meta {font-size:11px;line-height:1.4;text-align:center}
+.plan-day-minutes {display:none}
+.plan-day-today {position:absolute;right:4px;top:3px;font-size:9px;line-height:1.3;padding:1px 3px;border-radius:3px;background:var(--surface);color:var(--success)}
+.plan-week-caption {justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:10px}
+.plan-date-scope {gap:6px;flex-wrap:wrap}
+.plan-date-scope button {padding:4px 8px;min-height:28px;border-radius:6px;border:1px solid var(--border);font-size:11px;background:var(--surface);color:var(--text-secondary)}
+.plan-date-scope button[aria-pressed=true] {border-color:var(--success);color:var(--success);background:var(--success-soft)}
+.plan-date-scope>span,.plan-week-count {display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.plan-redesign .plan-date-list {padding:0;border-radius:9px;overflow:hidden}
+.plan-redesign .plan-day-section {padding:0;border:0}
+.plan-redesign .plan-day-heading {padding:8px 12px;margin:0;font-size:11px;border-top:1px solid var(--border);background:var(--surface-muted)}
+.plan-redesign .plan-day-heading h2 {font-size:12px;margin:0}
+.plan-redesign .plan-table-head,.plan-redesign .plan-table-row .date-task-heading {display:grid;grid-template-columns:var(--task-columns);gap:var(--task-gap);align-items:center;padding:12px}
+.plan-redesign .plan-table-head {padding-block:8px;background:var(--surface-muted);color:var(--muted);font-size:11px}
+.plan-redesign .plan-table-row {min-width:0;margin:0;padding:0;border-top:1px solid var(--border);background:var(--surface)}
+.plan-redesign .plan-table-row.table-today {background:var(--task-tint);box-shadow:inset 3px 0 var(--accent-action)}
+.plan-redesign .plan-table-row .date-task-heading {min-height:84px}
+.plan-redesign .plan-table-row .date-task-check {width:17px;height:17px;margin:0}
+.plan-redesign .plan-table-row .agenda-stamp {grid-area:auto;font-size:12px;line-height:1.5;display:block}
+.plan-redesign .plan-table-row .agenda-stamp b,.plan-redesign .plan-table-row .agenda-stamp small {display:block}
+.plan-redesign .plan-table-row .agenda-stamp small {font-size:11px;color:var(--muted);margin-top:3px}
+.plan-redesign .plan-table-row .date-task-title {font-size:14px;font-weight:650;line-height:1.6;text-decoration:none}
+.plan-redesign .plan-table-row .task-context {display:block;font-size:11px;line-height:1.6;margin:2px 0 0}
+.plan-redesign .plan-table-row .table-task-description {font-size:12px;line-height:1.75;margin:4px 0 0;overflow-wrap:anywhere;white-space:pre-wrap;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.plan-redesign .plan-table-row .plan-table-standard {font-size:12px;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}
+.table-field-label {display:none}
+.plan-redesign .plan-table-row .agenda-time {grid-area:auto;display:flex;align-items:center;gap:3px;white-space:nowrap;color:var(--muted);font-size:11px}
+.plan-redesign .plan-table-row .date-task-actions {display:flex;gap:3px;align-items:center;justify-content:flex-end;flex-wrap:nowrap}
+.plan-redesign .plan-table-row .task-more {width:25px;height:30px;flex:none;color:var(--text-secondary)}
+.table-completed {display:inline-flex;align-items:center;gap:2px;color:var(--success);font-size:11px;white-space:nowrap}
+.plan-redesign .plan-table-row.completed .table-task-description {color:var(--muted)}
+.plan-redesign .plan-table-row .date-step-toggle {display:flex;min-height:26px;font-size:11px;margin:4px 0 0;padding:3px 0}
+.plan-redesign .plan-table-row .date-task-body {margin:0 12px 12px 90px;padding-top:10px;border-top:1px dashed var(--border)}
+.plan-redesign .plan-table-row .plan-step-body,.plan-redesign .plan-table-row .plan-task-original {font-size:13px}
+.plan-redesign .plan-table-row>.workspace-error {padding:0 12px 12px;font-size:12px}
+.plan-redesign .plan-group-date {padding:0;overflow:hidden}
+.plan-redesign .plan-group-date>h4 {padding:10px 12px;margin:0}
+.daily-view.plan-redesign {--task-columns:20px minmax(0,1.4fr) minmax(110px,1fr) 62px 74px}
+.daily-view.plan-redesign .daily-heading {margin-bottom:24px}
+.daily-view.plan-redesign .daily-week {padding:16px 18px;margin-bottom:14px}
+.daily-view.plan-redesign .daily-days {margin-top:12px}
+.daily-view.plan-redesign .daily-week-summary {font-size:11px}
+.daily-view.plan-redesign .daily-tasks {padding:14px}
+.daily-view.plan-redesign .daily-list-heading {margin:0 0 12px}
+.daily-view.plan-redesign .daily-list-heading h2 {font-size:16px}
+.daily-view.plan-redesign .daily-list {padding:0;border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.daily-view.plan-redesign .daily-list>li {padding:0}
+.daily-view.plan-redesign .plan-table-head {border:1px solid var(--border);border-bottom:0;border-radius:8px 8px 0 0}
+.daily-view.plan-redesign .plan-table-head+.daily-list {border-top-left-radius:0;border-top-right-radius:0}
+.daily-view.plan-redesign .plan-table-row>.date-task-heading {min-height:102px}
+.daily-view.plan-redesign .plan-table-row .agenda-stamp {display:none}
+.daily-view.plan-redesign .plan-table-row .date-task-body {margin-left:42px}
+.daily-view.plan-redesign .overdue-board {margin:0 0 14px;background:var(--warning-soft);border-color:color-mix(in srgb,var(--warning) 25%,var(--border))}
+.daily-view.plan-redesign .overdue-board .daily-list-heading {margin:0}
+.daily-view.plan-redesign .daily-summary h2 {font-size:15px}
+@container (max-width:620px) {
+  .plan-redesign .plan-table-head {display:none}
+  .plan-redesign .plan-table-row .date-task-heading {grid-template-columns:20px minmax(0,1fr) auto;gap:6px 10px;align-items:start}
+  .plan-redesign .plan-table-row .agenda-stamp {display:none}
+  .plan-redesign .plan-table-row .date-task-caption {grid-column:2}
+  .plan-redesign .plan-table-row .plan-table-standard {grid-column:2;grid-row:2}
+  .plan-redesign .plan-table-row .table-field-label {display:inline;color:var(--muted);margin-right:5px}
+  .plan-redesign .plan-table-row .agenda-time {grid-column:2;grid-row:3}
+  .plan-redesign .plan-table-row .date-task-actions {grid-column:3;grid-row:1 / 4;flex-direction:column}
+  .plan-redesign .plan-table-row .date-task-body {margin-left:42px}
+  .plan-redesign .plan-table-row .date-task-check {margin-top:3px}
+  .plan-day-number small {display:block;margin:3px 0 0}
+  .plan-week-count>span {display:none}
+}
+@media(max-width:767px) {
+  .plan-redesign .compact-plan-heading {flex-wrap:wrap}
+  .plan-redesign .compact-plan-heading h1 {font-size:22px}
+  .plan-redesign .heading-actions {justify-content:flex-start}
+  .plan-week-title h2 {font-size:17px}
+  .plan-day-number {font-size:20px}
+  .plan-week-days>button {padding:12px 2px;min-height:80px}
+  .daily-view.plan-redesign .daily-week {padding:14px 12px}
+  .daily-view.plan-redesign .daily-tasks {padding:12px}
+}

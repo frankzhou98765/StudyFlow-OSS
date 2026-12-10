@@ -1,0 +1,48 @@
+.calendar-reminder-tools {display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.calendar-reminder-tools .calendar-utility {display:flex;align-items:center;gap:6px;min-height:34px;padding:7px 12px;border:1px solid var(--border);border-radius:22px;background:var(--surface);color:var(--text);font-size:12px;white-space:nowrap}
+.calendar-reminder-tools small {font-size:11px;color:var(--muted);margin-left:auto}
+.calendar-detail-reminder {padding-right:20px;margin-bottom:16px}.calendar-detail-reminder:empty {display:none}
+.calendar-tools {flex-wrap:wrap}
+.reminder-symbol {display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:42px;height:42px;background:var(--accent-mint);color:#255457;border-radius:14px}
+.reminder-status {font-size:12px;border-radius:5px;background:var(--surface-muted);color:var(--muted);padding:3px 7px}
+.reminder-status.enabled {background:var(--success-soft);color:var(--success)}
+.reminder-center.modal {width:570px;max-height:calc(100dvh - 48px);overflow-y:auto}
+.reminder-heading {display:flex;align-items:center;gap:12px;padding-right:20px;margin-bottom:18px}
+.reminder-heading h2,.calendar-export-dialog h2 {font-size:19px;font-weight:550}
+.reminder-heading p {font-size:12px;color:var(--muted);margin-top:4px}
+.reminder-boundary {font-size:12px;color:var(--muted);line-height:1.85;padding:12px 14px;background:var(--surface-muted);border-radius:12px;margin:12px 0 18px}
+.reminder-preferences {display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:0 0 15px;border-bottom:1px solid var(--border)}
+.reminder-preferences label,.reminder-check,.reminder-export-types label {display:flex!important;flex-direction:row!important;align-items:center;gap:8px;font-size:12px!important;margin:0!important}
+.reminder-center input[type=checkbox],.reminder-export-types input {width:15px;height:15px;min-height:0;accent-color:var(--accent-action);margin:0}
+.reminder-preferences button {display:flex;align-items:center;gap:4px;font-size:11px;color:var(--text-secondary);padding:0}
+.reminder-hint {font-size:11px;color:var(--muted);line-height:1.85;margin:8px 0 14px}
+.reminder-list-heading {display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0 12px}
+.reminder-list-heading h3 {font-size:13px;font-weight:550}.reminder-list-heading small {color:var(--muted);margin-left:4px}
+.reminder-list-heading>div {display:flex;align-items:center;gap:6px}.reminder-list-heading .button {font-size:12px;padding:7px 12px;min-height:34px}
+.reminder-empty {display:flex;align-items:center;flex-direction:column;gap:9px;padding:35px 10px;color:var(--muted)}
+.reminder-empty span {font-size:12px}.reminder-empty p {color:var(--text)}
+.reminder-rule {border-top:1px solid var(--border);padding:16px 0 12px;min-width:0}
+.reminder-rule h3 {font-size:13px;font-weight:550;overflow-wrap:anywhere}.reminder-rule h3 small {font-size:10px;font-weight:400;padding:3px 6px;margin-left:5px;background:var(--surface-raised);border-radius:6px;white-space:nowrap}
+.reminder-rule p {font-size:11px;color:var(--muted);margin-top:5px}
+.reminder-row-actions {display:flex;justify-content:flex-end;gap:14px;margin-top:10px;font-size:11px;color:var(--text-secondary)}
+.reminder-row-actions button {padding:2px 0}.reminder-row-actions button:hover {text-decoration:underline}
+.reminder-editor {margin-top:20px}.reminder-editor h3 {font-size:14px;margin-bottom:16px}
+.reminder-weekdays,.reminder-export-types {border:0;padding:0;margin:14px 0 18px;min-width:0}
+.reminder-weekdays legend,.reminder-export-types legend {font-size:12px;margin-bottom:9px;color:var(--text-secondary)}
+.reminder-weekdays {display:flex;gap:7px;flex-wrap:wrap}
+.reminder-weekdays label {margin:0;position:relative}
+.reminder-weekdays input {position:absolute;opacity:0;inset:0;width:100%!important;height:100%!important}
+.reminder-weekdays span {width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--border);border-radius:50%;font-size:12px}
+.reminder-weekdays input:checked+span {background:var(--accent-action);color:var(--action-text);border-color:var(--accent-action)}
+.reminder-weekdays input:focus-visible+span {outline:2px solid var(--accent);outline-offset:3px}
+.reminder-export-types {display:grid;gap:12px}
+.calendar-export-dialog.modal {width:460px}.calendar-export-dialog>.reminder-symbol {margin-bottom:14px}
+.reminder-toast {position:fixed;bottom:24px;right:24px;width:340px;max-width:calc(100vw - 32px);padding:16px;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:18px;box-shadow:0 8px 35px #0002;z-index:70}
+.reminder-toast-heading {display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.reminder-toast-heading>span {display:flex;align-items:center;gap:7px;font-size:11px;color:var(--muted)}
+.reminder-toast .icon-button {width:25px;height:25px}
+.reminder-toast h2 {font-size:15px;font-weight:550;overflow-wrap:anywhere}
+.reminder-toast p {font-size:11px;color:var(--muted);margin-top:6px}
+.reminder-toast-actions {display:flex;align-items:center;gap:8px;margin-top:16px;flex-wrap:wrap}
+.reminder-toast-actions .button {font-size:12px;min-height:34px;padding:7px 12px}.reminder-toast-actions>button:last-child {font-size:11px;color:var(--muted);margin-left:auto}
+:root[data-theme=dark] .reminder-symbol {background:#254345;color:#b9edf0}
+@media(max-width:767px){.reminder-center.modal,.calendar-export-dialog.modal {max-width:calc(100vw - 24px);padding:24px 18px}.reminder-center input:not([type=checkbox]),.reminder-center select,.calendar-export-dialog input:not([type=checkbox]),.calendar-export-dialog select {font-size:16px}.reminder-heading p {max-width:24ch}.reminder-toast {bottom:88px;right:16px;width:330px}.reminder-preferences {gap:13px}}
